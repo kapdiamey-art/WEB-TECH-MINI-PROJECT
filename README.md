@@ -42,10 +42,7 @@ Bulk garbage collection
 Special cleaning services
 
 
-🔐 4. Database Management
-
-Stores user complaints
+3. Database Management
 
 Stores service requests
-
 Maintains records for administrative review
